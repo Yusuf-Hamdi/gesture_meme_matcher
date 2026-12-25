@@ -1,0 +1,15 @@
+# MediaPipe downloads these on first launch
+*.task
+
+# Local Python environment and editor state
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.log
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
